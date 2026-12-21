@@ -1,6 +1,3 @@
-from turtle import rt
-
-
 def Addition(no1,no2):                                      #4
     result = 0
     result = no1 + no2
@@ -23,4 +20,3 @@ def main():                                                 #2
 
 if __name__=="__main__":                #1
     main()
-    

@@ -1,0 +1,16 @@
+
+def main():
+    Data = [  ] 
+    size = int(input("Enter ELement :"))
+
+    
+    print("Please Enter the Elements : ")
+    for i in range(size):
+        no = int(input())
+        Data.append(no)
+    sum = 0
+    for x in Data:
+        sum = sum + x
+    print("Summetion is",sum)    
+if __name__ == "__main__":
+    main()
