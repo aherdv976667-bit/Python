@@ -9,4 +9,3 @@ def fact(n) :
 Ans = fact(num)
 print("Factorial of the number are",Ans)
 
-
