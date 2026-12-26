@@ -1,8 +1,7 @@
 from functools import reduce
+
 CheckEven = lambda No :(No % 2 == 0)
-
 Increment = lambda No: No + 1
-
 Addition = lambda a,b: a + b
 
 def main():
@@ -17,6 +16,9 @@ def main():
 
     RData = reduce(Addition,MData)
     print("Data after Reduce",RData)
+
+
+
 if __name__ == "__main__":
     main()
     
