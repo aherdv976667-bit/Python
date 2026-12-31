@@ -1,9 +1,13 @@
-import schedulr
+import schedule
+import datetime
 import time
 
-def main ():
-    print("Inside Task Schedular :",datetime.datetime.now())
+def Display():
+    print("Jay Ganesh...")
 
-
-if __name__ == "__main__" :
+def main():
+    print("Inside Task Schedular : ",datetime.datetime.now())
+    Display()
+    
+if __name__ == "__main__":
     main()
